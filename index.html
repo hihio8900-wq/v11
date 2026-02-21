@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franklin Planner - Master Your Time</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <h1 id="date-display">2026.02.21</h1>
+                <p id="time-display" class="clock">11:27 AM</p>
+            </div>
+            <div class="header-right">
+                <span class="logo">Franklin Planner</span>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <!-- Mission Section -->
+            <section class="section mission-section">
+                <div class="section-card">
+                    <h2>Personal Mission Statement</h2>
+                    <textarea id="mission-input" placeholder="What is your primary purpose today?"></textarea>
+                </div>
+            </section>
+
+            <div class="content-grid">
+                <!-- Task List Section -->
+                <section class="section tasks-section">
+                    <div class="section-card">
+                        <div class="section-header">
+                            <h2>Prioritized Daily Tasks</h2>
+                            <div class="task-controls">
+                                <select id="priority-select">
+                                    <option value="A">Priority A (Essential)</option>
+                                    <option value="B">Priority B (Important)</option>
+                                    <option value="C">Priority C (Optional)</option>
+                                </select>
+                                <button id="add-task-btn" class="btn-primary">+</button>
+                            </div>
+                        </div>
+                        <div class="input-row">
+                            <input type="text" id="task-input" placeholder="Add a new task...">
+                        </div>
+                        <ul id="task-list" class="task-list">
+                            <!-- Tasks will be injected here -->
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Daily Record Section -->
+                <section class="section record-section">
+                    <div class="section-card">
+                        <h2>Daily Record of Events</h2>
+                        <textarea id="journal-input"
+                            placeholder="Note down key events, thoughts, or reflections..."></textarea>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 Franklin Style Planner. Success is the constant realization of a worthy ideal.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
