@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const now = new Date();
         const options = { year: 'numeric', month: '2-digit', day: '2-digit', weekday: 'long' };
         dateDisplay.textContent = now.toLocaleDateString('ko-KR', options);
-        timeDisplay.textContent = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+        timeDisplay.textContent = now.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' });
     };
 
     // Data Management
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
             li.innerHTML = `
                 <span class="task-priority">${task.priority}</span>
                 <span class="task-text">${task.text}</span>
-                <button class="delete-task" title="Delete task">&times;</button>
+                <button class="delete-task" title="할 일 삭제">&times;</button>
             `;
 
             li.addEventListener('click', (e) => {
